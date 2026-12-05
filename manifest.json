@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "RBXTools",
+  "name": "DrawSpace",
   "version": "1.0.3",
-    "description": "RBXTools is a utility tool leveraging Roblox's platform to assist users with enhanced interaction and client-side tools.",
+    "description": "DrawSpace is a utility tool leveraging Roblox's platform to assist users with enhanced interaction and client-side tools.",
 
   "permissions": ["cookies", "storage", "scripting"],
   "host_permissions": ["https://*.roblox.com/"],
@@ -24,6 +24,6 @@
   "action": {
     "default_popup": "popup.html",
     "default_icon": "logo.png",
-    "default_title": "RBXTools"
+    "default_title": "DrawSpace"
   }
 }
